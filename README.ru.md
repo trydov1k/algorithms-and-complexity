@@ -8,9 +8,9 @@
 
 | Работа | Задача | Проверка |
 | --- | --- | --- |
- |
- |
- |
+ · [Отчёт (DOCX)](docs/Homework1.docx) |
+ · [Отчёт (DOCX)](docs/Homework2.docx) |
+ · [Отчёт (DOCX)](docs/Homework3.docx) |
 
 ### Почему проверка кучи занимает O(n)
 

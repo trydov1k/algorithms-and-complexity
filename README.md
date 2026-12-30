@@ -8,9 +8,9 @@ This repository collects my C# implementations of algorithms and data structures
 
 | Assignment | Problem | Explore |
 | --- | --- | --- |
- |
- |
- |
+ · [Report (RU, DOCX)](docs/Homework1.docx) |
+ · [Report (RU, DOCX)](docs/Homework2.docx) |
+ · [Report (RU, DOCX)](docs/Homework3.docx) |
 
 ### Why checking a heap takes O(n) time
 
