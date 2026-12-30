@@ -8,15 +8,15 @@
 
 | Работа | Задача | Проверка |
 | --- | --- | --- |
-| [№ 1 · 9 задач](HomeWork1/) | [Проверить, задаёт ли массив минимальную двоичную кучу](HomeWork1/Task25.cs) | [Тесты](Tests/Homework1Tests/Task25Tests.cs) · [Замер](Benchmark/Homework1Benchmarks/Task25Benchmark.cs) |
-| [№ 2 · 10 задач](Homework2/) | [Объединять капиталы попарно с помощью очереди с приоритетом](Homework2/Tasks/Task2.cs) | [Тесты](Homework2/Tests/Task2Tests.cs) · [Замер](Homework2/Benchmarks/Task2Benchmark.cs) |
-| [№ 3 · 10 задач](Homework3/) | [Упорядочить участников так, чтобы родители шли раньше детей](Homework3/Tasks/Task32.cs) | [Тесты](Homework3/Tests/Task32Tests.cs) · [Замер](Homework3/Benchmarks/Task32Benchmark.cs) |
+ |
+ |
+ |
 
 ### Почему проверка кучи занимает O(n)
 
 В массиве `[1, 3, 2, 7, 5]` достаточно проверить два элемента. Корень `1` не больше своих детей `3` и `2`, а `3` не больше `7` и `5`. Остальные элементы — листья. Если заменить `5` на `2`, проверка остановится на паре `3 > 2`.
 
-Метод [Solve(int\[\])](HomeWork1/Task25.cs) сравнивает каждого родителя максимум с двумя детьми. В худшем случае он проходит по всем родителям за **O(n)** времени и использует **O(1)** дополнительной памяти.
+Метод [Solve(int\[\])](Homework1/Task25.cs) сравнивает каждого родителя максимум с двумя детьми. В худшем случае он проходит по всем родителям за **O(n)** времени и использует **O(1)** дополнительной памяти.
 
 ## Реализации на C#
 
@@ -31,8 +31,8 @@
 Установите .NET 10 SDK и выполните команды из корня репозитория.
 
 ```sh
-dotnet build Algorithms-and-analis.sln
-dotnet test Algorithms-and-analis.sln
+dotnet build AlgorithmsAndComplexity.sln
+dotnet test AlgorithmsAndComplexity.sln
 ```
 
 ## Замеры производительности

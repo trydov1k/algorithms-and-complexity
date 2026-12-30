@@ -1,6 +1,6 @@
 ﻿using BenchmarkDotNet.Attributes;
 using Homework2.Tasks;
-using HomeWork2.TestCases;
+using Homework2.TestCases;
 
 namespace Homework2.Benchmarks;
 

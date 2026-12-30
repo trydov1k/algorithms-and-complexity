@@ -1,4 +1,4 @@
-﻿namespace HomeWork2.TestCases;
+﻿namespace Homework2.TestCases;
 
 public static class Task6Cases
 {

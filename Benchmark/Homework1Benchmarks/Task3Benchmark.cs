@@ -1,7 +1,7 @@
 ﻿using BenchmarkDotNet.Attributes;
-using HomeWork1;
+using Homework1;
 
-namespace Benchmark.HomeWork1Benchmarks;
+namespace Benchmark.Homework1Benchmarks;
 
 public class Task3Benchmark
 {

@@ -1,5 +1,5 @@
 ﻿using Benchmark.Configs;
-using Benchmark.HomeWork1Benchmarks;
+using Benchmark.Homework1Benchmarks;
 using BenchmarkDotNet.Running;
 using Perfolizer.Horology;
 

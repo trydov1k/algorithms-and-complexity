@@ -1,4 +1,4 @@
-﻿namespace HomeWork1;
+﻿namespace Homework1;
 
 public static class Task25
 {

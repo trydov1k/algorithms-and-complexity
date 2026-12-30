@@ -1,4 +1,4 @@
-﻿namespace HomeWork1.TestCases;
+﻿namespace Homework1.TestCases;
 
 public static class TestDataGenerator
 {

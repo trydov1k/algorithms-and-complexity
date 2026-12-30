@@ -1,6 +1,6 @@
 ﻿using Algorithms.Algorithms.Sorters;
 
-namespace HomeWork1;
+namespace Homework1;
 
 public class Task23
 {

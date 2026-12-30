@@ -1,6 +1,6 @@
 ﻿using Algorithms.Algorithms.Sorters;
 using FluentAssertions;
-using HomeWork1.TestCases;
+using Homework1.TestCases;
 using NUnit.Framework;
 
 namespace Tests.Homework1Tests;

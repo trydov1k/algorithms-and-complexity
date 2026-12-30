@@ -1,6 +1,6 @@
 ﻿using FluentAssertions;
 using Homework2.Tasks;
-using HomeWork2.TestCases;
+using Homework2.TestCases;
 using NUnit.Framework;
 
 namespace Homework2.Tests;
