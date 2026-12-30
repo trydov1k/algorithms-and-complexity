@@ -1,8 +1,15 @@
-﻿namespace Homework1;
+using Benchmark.Configs;
+using Homework1.Benchmarks;
+using BenchmarkDotNet.Running;
+using Perfolizer.Horology;
 
-public static class Program
+if (args.Contains("--solve"))
 {
-    public static void Main(string[] args)
-    {
-    }
+    Homework1.Tasks.Task25.Solve();
+    return;
 }
+
+BenchmarkRunner.Run<Task25Benchmark>(new MyConfig(
+    timeUnit: TimeUnit.Microsecond,
+    sizeUnit: null,
+    hideMethods: true));

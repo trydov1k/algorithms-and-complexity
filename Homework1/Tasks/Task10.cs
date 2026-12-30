@@ -1,6 +1,6 @@
-﻿using System.Numerics;
+using System.Numerics;
 
-namespace Homework1;
+namespace Homework1.Tasks;
 
 public static class Task10
 {

@@ -1,9 +1,9 @@
-﻿using FluentAssertions;
-using Homework1;
+using FluentAssertions;
+using Homework1.Tasks;
 using Homework1.TestCases;
 using NUnit.Framework;
 
-namespace Tests.Homework1Tests;
+namespace Homework1.Tests;
 
 public class Task23Tests
 {

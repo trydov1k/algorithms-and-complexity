@@ -1,4 +1,6 @@
-﻿namespace Homework1.TestCases;
+using Homework1.Tasks;
+
+namespace Homework1.TestCases;
 
 public class Task14Cases
 {

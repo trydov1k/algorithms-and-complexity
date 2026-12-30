@@ -1,6 +1,6 @@
-﻿using Algorithms.Algorithms.Sorters;
+using Algorithms.Algorithms.Sorters;
 
-namespace Homework1;
+namespace Homework1.Tasks;
 
 public static class Task14
 {

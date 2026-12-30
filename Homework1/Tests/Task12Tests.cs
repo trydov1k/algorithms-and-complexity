@@ -1,9 +1,9 @@
-﻿using Algorithms.Algorithms.Sorters;
+using Algorithms.Algorithms.Sorters;
 using FluentAssertions;
 using Homework1.TestCases;
 using NUnit.Framework;
 
-namespace Tests.Homework1Tests;
+namespace Homework1.Tests;
 
 public class Task12Tests
 {

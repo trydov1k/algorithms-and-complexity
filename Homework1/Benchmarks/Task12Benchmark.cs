@@ -1,9 +1,9 @@
-﻿using Algorithms.Algorithms.Sorters;
+using Algorithms.Algorithms.Sorters;
 using BenchmarkDotNet.Attributes;
-using Homework1;
+using Homework1.Tasks;
 using Homework1.TestCases;
 
-namespace Benchmark.Homework1Benchmarks;
+namespace Homework1.Benchmarks;
 
 public class Task12Benchmark
 {
